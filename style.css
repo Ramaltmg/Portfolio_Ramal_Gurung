@@ -1,0 +1,84 @@
+header {
+    background: darkblue;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+}
+
+header nav ul li a:hover {
+    background: #666;
+    border-radius: 4px;
+}
+
+.projects-container {
+    display: flex;              /* Place projects in a row */
+    gap: 400px;                  /* Space between the boxes */
+    justify-content: center;    /* Center the boxes horizontally */
+    flex-wrap: wrap;            /* Wrap to next line on small screens */
+}
+
+.project {
+    background: #eeeeee;
+    padding: 15px;
+    border-radius: 8px;
+    width: 300px;               /* Fixed width for each box */
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* subtle shadow */
+}
+
+.project img {
+    width: 100%;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea {
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #999;
+}
+
+button {
+    padding: 12px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: black;
+}
+
+/* FOOTER */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 20px;
+}
+
